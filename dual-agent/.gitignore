@@ -1,0 +1,35 @@
+.env/
+.venv/
+__pycache__/
+*.ini
+implStrat.md
+old/
+~$*
+.DS_Store
+.env
+
+# Raw generated run artifacts (final OWLs, log_analysis_*, and reports are kept)
+logs/
+validations/
+reviews/
+scratchpads/
+*_generator_*.json
+*_generator_*.log
+*_validation_*.json
+*_validation_*.xml
+*_validation_*.log
+*_review_iter*.json
+*_scratchpad_*.json
+*_oops_result*.xml
+*_pre_validation*.owl
+*_correction_*.owl
+*_concat.owl
+*_EdifactCQ*.owl
+*_MusicSCQ*.owl
+xml_combined_owl*.xml
+debug_owl_content*.xml
+data/output/*.zip
+data/FinalResults/*.zip
+
+# Test fixtures stay tracked
+!tests/data/output/*.xml

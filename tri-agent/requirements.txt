@@ -1,0 +1,12 @@
+pyyaml
+pandas
+pydantic
+pathlib
+langgraph
+rdflib
+google-genai
+langchain-google-genai
+requests
+unittest
+pytest
+owlready2
